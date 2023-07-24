@@ -1,6 +1,6 @@
 ## Audio to MIDI Transcription with Transformers
 
-### Overview
+## Overview
 
 This project is an attempt to improve on the results obtained by Hawthorne et al. in "Sequence-to-Sequence Piano Transcription with Transformers" [1]. We plan to improve the model by pretraining it on a large synthetic dataset of paired raw audio and midi files and fine-tuning it later for more specific tasks (e.g., piano transcription with the MAESTRO dataset). 
 
@@ -10,17 +10,18 @@ With this in mind we will attempt their transcription results using a similar mo
 
 For our first venture into pretraining a transformer for music transcription, we will focus on piano. However, in the future we envision pretraining a model on a variety of synthetic instruments and fine-tuning it for them as well. Currently lack of datasets is the largest obstacle preventing this idea. 
 
-### Motivation
+## Motivation
 Symbolic representations of music are much more flexible than their raw audio counterparts. Musicians, producers, composers, and teachers make use of MIDI (a common symbolic music format) frequently in their core tasks. Benefits of using symbolic representations include: 
 
-1. Symbolic representations provide accurate instructions on pitch, rhythm, and dynmaics and provide visual clarity, enabling quick understanding of complex musical structures.
+1. Symbolic representations provide accurate instructions on pitch, rhythm, and dynamics and provide visual clarity, enabling quick understanding of complex musical structures.
 2. Symbolic representations of music are useful as practice tracks as it is easy to speed up or slow down the tempo and remove parts or make them louder or softer.
 3. Symbolic representations such as MIDI allow for easy arrangement changes.
 
 Another important motivator for this project is the relative dearth of symbolic music datasets and matched raw audio/symbolic datasets. A high-fidelity audio transcription model could be part of a pipeline to create large and/or genre specific datasets for a wide variety of instruments and purposes. 
 
-### Proposed Method
-1. **Dataset Creation**: In order to create our large dataset of synthetic data, we used the Lakh MIDI Dataset[3]. 
+## Proposed Method
+### **Dataset Creation**: 
+In order to create our large dataset of synthetic data, we used the Lakh MIDI Dataset[3]. 
 
 
 ### Questions
