@@ -5,3 +5,4 @@ We downloaded the `LMD-full` collection of deduped MIDI files from [Colin Raffel
 
 Once we had narrowed down our list of MIDIs, we converted them to raw audio using the software synthesizer [FluidSynth](https://www.fluidsynth.org/). We used the GeneralUser GS SoundFont and the "Bright Grand Piano" instrument. In the future, we could synthesize many other instruments as well to create a more robust transcription model.
 
+![sparisty](https://github.com/sadiela/audio_to_midi/blob/main/sparsity_scores.png)
